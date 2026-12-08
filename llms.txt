@@ -1,0 +1,89 @@
+# Muhammed Nahas N
+
+> Personal portfolio of Muhammed Nahas N — Computer Science and Engineering graduate, Software Engineer, Full-Stack & Backend Developer, and Technical SEO Practitioner based in Karunagappally, Kollam, Kerala, India.
+
+- Website: [Portfolio](https://muhammednahas.vercel.app/)
+- Sitemap: [Sitemap](https://muhammednahas.vercel.app/sitemap.xml)
+
+## About
+
+Muhammed Nahas N is a Computer Science and Engineering graduate (2026) and Software Engineer building modern web applications, backend systems, and API-driven software solutions. His experience spans frontend and backend development, relational database management, AI-assisted development workflows, and digital marketing with a focus on technical search engine optimization (SEO), website auditing, and analytics. Alongside engineering, he has held leadership roles across the National Service Scheme (NSS), National Cadet Corps (NCC), and technical student chapters.
+
+- [About Section](https://muhammednahas.vercel.app/#about): Overview, education, experience, achievements, and leadership history.
+
+## Education
+
+- **B.Tech in Computer Science and Engineering** (2022–2026, Graduated — First Class): College of Engineering Perumon, APJ Abdul Kalam Technological University (KTU).
+- **B.A. in Tourism Studies** (2023–2026, Completed — Distance Education / ODL): Indira Gandhi National Open University (IGNOU).
+- **Higher Secondary Education** (2022): BHSS Karunagappally.
+- **SSLC** (2020): BHSS Karunagappally.
+
+## Professional Experience
+
+- **Software Engineer — Avanza Infotech (Networkz Systems, Kollam Campus)** (November 2026 – Present, Kollam, Kerala, India): Develops and maintains web-based software applications, working on frontend and backend development, API integration, database-related tasks, debugging, and testing.
+- **Digital Marketer — Khadamath** (September 2026 – October 2026): Worked on SEO and digital marketing activities for a UAE-based marketplace and business management platform, including technical SEO, on-page SEO, keyword research, Google Search Console, metadata optimization, indexing, and website optimization.
+- **Software Engineer Intern — Networkz Systems, Kollam Campus** (May 2026 – August 2026, Kollam, Kerala, India): Contributed to web application development, feature implementation, API integration, and database-related development.
+- **UI/UX Design Intern — Infosys Springboard** (February 2026 – April 2026): Worked on the *Real-Time Maritime Vessel Tracking and Port Analytics System with Safety Visualization Tools* project, handling Figma UI/UX design, wireframing, prototyping, dashboard design, data visualization, notification and alert interfaces, and reusable design components.
+
+## Technical Skills
+
+- **Programming Languages**: Java, JavaScript, Python, C, SQL
+- **Frontend Development**: HTML5, CSS3, React.js, Next.js, TypeScript, Tailwind CSS, Vite
+- **Backend Development**: Java, Spring Boot, Node.js, REST APIs, Maven
+- **Database Technologies**: PostgreSQL, MySQL, Supabase, Prisma
+- **Development Tools**: Git, GitHub, VS Code, LaTeX
+- **AI & Computer Vision**: YOLO, Mask R-CNN, TensorFlow.js, Computer Vision, AI-assisted Development
+- **AR Development**: Unity, Vuforia, ARCore, ARKit, MediaPipe
+- **Digital Marketing & SEO**: Technical SEO, On-page SEO, Keyword Research, Website Auditing, Google Search Console, Google Analytics 4, Google Tag Manager, SEMrush, Sitemap Optimization, Robots.txt, Metadata Optimization
+- **Design & Productivity**: Canva, Figma, MS Word, MS Excel
+- **Soft Skills**: Leadership, Teamwork, Communication, Problem Solving, Time Management, Public Speaking, Event Coordination, Adaptability
+- [Skills & SEO Section](https://muhammednahas.vercel.app/#services): Categorized technical skills, soft skills, and digital marketing focus areas.
+
+## Projects
+
+- **AI-Powered Smart Farm Protection System**: AI-powered smart farm protection system focusing on wildlife and bird intrusion detection and deterrence techniques using Python, YOLOv8, Mask R-CNN, ESP32-CAM, and IoT; connected to the IEEE ICSADL 2026 research paper ([IEEE Xplore Publication](https://ieeexplore.ieee.org/document/11451990/)).
+- **[NS-Kollam Website](https://www.nskollam.com/)**: Structured web application built with React, Java 21, Spring Boot 3.5, PostgreSQL 18, and Flyway, involving backend engineering, database management, modular architecture, and full-stack development.
+- **[Avanza Infotech Website](https://www.avanzainfotech.com/)**: Completed website development project using React, Java Spring Boot, and PostgreSQL.
+- **[SplitTour - Explore Together, Pay Smarter](https://split-tour-web.onrender.com/)**: Individual group travel expense manager and planner built with React, Vite, Tailwind CSS, and React Router ([GitHub Repository](https://github.com/nahas2003/split-tour-web)).
+- **[APJAKTU NSS Report Generator](https://ktu-nss-report-generator.onrender.com/)**: Individual web tool automating formatted NSS activity reports for APJAKTU units using HTML, CSS, JavaScript, Python, and Flask ([GitHub Repository](https://github.com/nahas2003/ktu-nss-report-generator-public)).
+- **TeeBazaar**: Website development project.
+- **Rudhiram – Blood Donation Platform**: Blood donation platform website project.
+- [Projects Section](https://muhammednahas.vercel.app/#portfolio): Complete project showcase.
+
+## Digital Marketing & SEO
+
+Focus areas include Search Engine Optimization, Technical SEO, On-page SEO, Keyword Research, Website Auditing, Google Search Console, Google Analytics 4, Google Tag Manager, Sitemap and Robots.txt configuration, Metadata Optimization, Search Indexing, and Website Performance Monitoring.
+
+- **[Khadamath](https://khadamath.com/)**: SEO and digital marketing activities for a UAE-based marketplace and business management platform.
+- **Docmer**: Technical SEO audit and website optimization covering sitemap, indexing, robots.txt, canonical URLs, and metadata.
+- **[Avanza Infotech](https://www.avanzainfotech.com/)**: Completed website development project.
+- **[NS-Kollam](https://www.nskollam.com/)**: Website development, digital marketing, and SEO work for Networkz Systems, Kollam.
+
+## Achievements and Leadership
+
+- **GATE 2026 Qualified** (2026): Computer Science and Information Technology.
+- **Young Innovators Program (YIP) 8.0 — District-Level Winner** (2026): Team Lead.
+- **IEEE Conference Paper Presentation — ICSADL 2026** (18–20 February 2026): Certificate of Presentation at the 5th International Conference on Sentiment Analysis and Deep Learning (Mid-West University, Birendranagar, Nepal) for *"Smart Farm Protection Systems based on AI: A Survey of Wildlife and Bird Intrusion Detection and Deterrence Techniques"* ([IEEE Xplore Document 11451990](https://ieeexplore.ieee.org/document/11451990/)).
+- **University Republic Day Parade Commander – 2026 (NSS)**: Commander of the Republic Day Parade 2026 under NSS, APJ Abdul Kalam Technological University.
+- **National Service Scheme (NSS)** (2024–2025): Volunteer Secretary, NSS Units 313 and 539.
+- **National Cadet Corps (NCC)**: Sergeant rank, five years of involvement, and NCC 'C' Certificate (2023).
+- **CSI Student Branch – CEP**: Student Mentor (July 2025 – May 2026) and Third-Year Representative (May 2024 – June 2025).
+- **BIS Club CEP**: CS Department Coordinator (June 2024 – May 2026).
+- **VYOM Space Club CEP**: General Secretary (July 2025 – December 2025).
+- **Kollam District Throwball Association**: Joint Secretary (June 2021 – May 2026).
+
+## Certifications
+
+- **Unity and Vuforia: Trying on Watches in Augmented Reality**: LinkedIn Learning (January 26, 2025).
+
+## Professional Profiles
+
+- [GitHub](https://github.com/nahas2003): Public repositories and software projects (`nahas2003`).
+- [LinkedIn](https://www.linkedin.com/in/muhammed-nahas-n/): Professional profile (`muhammed-nahas-n`).
+- [Instagram](https://www.instagram.com/muhammed_nahas.n/): Public social profile (`muhammed_nahas.n`).
+
+## Contact
+
+- **Email**: [muhammednahas2003@gmail.com](mailto:muhammednahas2003@gmail.com)
+- **Location**: Karunagappally, Kollam, Kerala, India
+- **Contact Form**: [Portfolio Contact Section](https://muhammednahas.vercel.app/#contact)

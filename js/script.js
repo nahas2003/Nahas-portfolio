@@ -1,6 +1,6 @@
 /* ============================== typing animation ============================ */
 var typed = new Typed(".typing",{
-    strings:["","Full Stack Developer","Web & AR Developer","Python Developer","Passionate Problem Solver "],
+    strings:["","Software Engineer","Full-Stack Developer","Backend Developer","Digital Marketing Enthusiast","Technical SEO Practitioner"],
     typeSpeed:100,
     BackSpeed:60,
     loop:true

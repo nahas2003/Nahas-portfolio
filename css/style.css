@@ -314,22 +314,25 @@ ul
     flex: 0 0 60%;
     max-width: 60%;
 }
-h3.hello
+.hello
 {
     font-size: 28px;
+    font-weight: 700;
     margin: 15px 0;
 }
-h3.hello span
+.hello .name
 {
     /* font-family: 'Poppins', sans-serif; */
     font-family: cursive;
     font-size: 36px;
     font-weight: 700;
     color: var(--skin-color);
+    display: inline;
 }
-h3.my-profession
+.my-profession
 {
     font-size: 30px;
+    font-weight: 700;
     margin: 15px 0;
 }
 .typing
@@ -350,8 +353,16 @@ h3.my-profession
     max-width: 40%;
     text-align: center;
     position: relative;
+    align-self: center;
 }
-.home-img::after
+.home .home-img picture
+{
+    position: relative;
+    display: inline-block;
+    line-height: 0;
+    max-width: 100%;
+}
+.home-img picture::after
 {
     content: '';
     position: absolute;
@@ -359,10 +370,10 @@ h3.my-profession
     width: 80px;
     border-bottom: 10px solid var(--skin-color);
     border-right: 10px solid var(--skin-color);
-    right: 20px;
-    bottom: -40px;
+    right: -25px;
+    bottom: -25px;
 }
-.home-img::before
+.home-img picture::before
 {
     content: '';
     position: absolute;
@@ -370,14 +381,19 @@ h3.my-profession
     width: 80px;
     border-top: 10px solid var(--skin-color);
     border-left: 10px solid var(--skin-color);
-    left: -20px;
-    top: -40px;
+    left: -25px;
+    top: -25px;
 }
 .home .home-img img
 {
     margin: auto;
     border-radius: 5px;
-    height: 400px;
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    display: block;
 }
 
 .home__icon_cont {
@@ -699,6 +715,7 @@ h3.my-profession
     font-size: 25px;
     color: #ffffff;
 }
+.service .service-item .service-item-inner h3,
 .service .service-item .service-item-inner h4
 {
     font-size: 18px;
@@ -957,11 +974,11 @@ h3.my-profession
         margin-top: 50px;
         max-width: 100%;
     }
-    .home-img::before{
+    .home-img picture::before{
         border-top: none;
         border-left: none;
     }
-    .home-img::after{
+    .home-img picture::after{
         border-bottom: none;
         border-right: none;
     }
@@ -971,7 +988,9 @@ h3.my-profession
     }
     .home-img img{
         object-fit: cover;
-        width: 100%
+        width: 100%;
+        height: 400px;
+        aspect-ratio: auto;
     }
 }
 @media (max-width:767px)
@@ -1048,7 +1067,7 @@ h3.my-profession
 }
 
 @media (max-width:565px) {
-    h3.hello span {
+    .hello .name {
         font-size: 32px;
         height: 160px;
     }
