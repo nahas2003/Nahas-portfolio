@@ -132,8 +132,8 @@
 </head>
 <body>
 
-    <div class="msg-pop-up">Message Sent, Thank You.</div>
-    <div class="failed-msgpop">Please Fill Proper Information</div>
+    <div class="msg-pop-up" role="status" aria-live="polite">Message sent! Thank you.</div>
+    <div class="failed-msgpop" role="alert" aria-live="assertive">Failed to send message. Please try again.</div>
 
   <!-- ===== Main Container Start ===== -->
   <div class="main-container">
@@ -1235,32 +1235,33 @@
           <h3 class="contact-title padd-15">SEND ME AN EMAIL</h3>
           <p class="contact-sub-title padd-15">I'M VERY RESPONSIVE TO MESSAGES</p>
           <!-- ====== Contact Form ====== -->
-          <form method="POST" onsubmit="SendMSG(event)">
+          <form method="POST" onsubmit="SendMSG(event)" novalidate>
+          <input type="text" id="_honey" name="_honey" tabindex="-1" autocomplete="off" style="display: none;" aria-hidden="true">
           <div class="row">
             <div class="contact-form padd-15">
               <div class="row">
                 <div class="form-item col-6 padd-15">
                   <div class="form-group">
-                    <input id="name" type="text" class="form-control" placeholder="Name">
+                    <input id="name" name="name" type="text" class="form-control" placeholder="Name" aria-label="Your Name" required>
                   </div>
                 </div>
                 <div class="form-item col-6 padd-15">
                   <div class="form-group">
-                    <input id="email" type="email" class="form-control" placeholder="Email">
+                    <input id="email" name="email" type="email" class="form-control" placeholder="Email" aria-label="Your Email" required>
                   </div>
                 </div>
               </div>
               <div class="row">
                 <div class="form-item col-12 padd-15">
                   <div class="form-group">
-                    <input id="subject" type="text" class="form-control" placeholder="Subject">
+                    <input id="subject" name="subject" type="text" class="form-control" placeholder="Subject" aria-label="Subject" required>
                   </div>
                 </div>
               </div>
               <div class="row">
                 <div class="form-item col-12 padd-15">
                   <div class="form-group">
-                    <textarea name="" class="form-control" id="message"  placeholder="Message"></textarea>
+                    <textarea name="message" class="form-control" id="message" placeholder="Message" aria-label="Your Message" required></textarea>
                   </div>
                 </div>
               </div>
@@ -1308,12 +1309,6 @@
   <script src="js/script.js"></script>
   <script src="js/style-switcher.js"></script>
   <script src="./projects/project.js"></script>
-   <script src="js/mail.js"></script>
-  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
-<script type="text/javascript">
-(function() {
-emailjs.init("uPrpl4Nh9ncLN8zhv");
-})();
-</script>
+  <script src="js/mail.js"></script>
 </body>
 </html>

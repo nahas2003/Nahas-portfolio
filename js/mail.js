@@ -1,56 +1,114 @@
-function SendMSG(e) {
+const FORMSUBMIT_ENDPOINT = "https://formsubmit.co/ajax/muhammednahas2003@gmail.com";
+let popupTimer = null;
+
+function isValidEmail(email) {
+  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+}
+
+async function SendMSG(e) {
   e.preventDefault();
-  let nam_txt = document.querySelector("#name");
-  let email_txt = document.querySelector("#email");
-  let subject_txt = document.querySelector("#subject");
-  let message_txt = document.querySelector("#message");
 
-  let body = "Name:" + nam_txt.value + ",  " + "email:" + email_txt.value + ",  " + "subject:" + subject_txt.value + ",  " + "Message : " + message_txt.value;
+  const nam_txt = document.querySelector("#name");
+  const email_txt = document.querySelector("#email");
+  const subject_txt = document.querySelector("#subject");
+  const message_txt = document.querySelector("#message");
+  const honey_txt = document.querySelector("#_honey");
+  const sendBtn = document.querySelector("#send_msg");
 
-  let temp = {
-    from_name: nam_txt.value,
-    to_name: "Muhammed Nahas N",
-    message: body
-  };
+  const name = nam_txt.value.trim();
+  const email = email_txt.value.trim();
+  const subject = subject_txt.value.trim();
+  const message = message_txt.value.trim();
+  const honey = honey_txt ? honey_txt.value : "";
 
-  if (
-    nam_txt.value === "" ||
-    email_txt.value === "" ||
-    subject_txt.value === "" ||
-    message_txt.value === ""
-  ) {
-    return alert("Please Fill Complete Details!!");
+  if (!name || !email || !subject || !message) {
+    return failure("Please fill in all required fields.");
   }
 
-  // ✅ Updated with your EmailJS credentials
-  emailjs.send('service_y1vs8la', 'template_1eyfnhb', temp, 'uPrpl4Nh9ncLN8zhv')
-    .then((res) => {
-      if (res.status === 200) {
-        success();
-      } else {
-        failure();
-      }
-    })
-    .catch(() => failure());
+  if (!isValidEmail(email)) {
+    return failure("Please enter a valid email address.");
+  }
 
-  nam_txt.value = "";
-  email_txt.value = "";
-  subject_txt.value = "";
-  message_txt.value = "";
+  const originalBtnText = sendBtn ? sendBtn.textContent : "Send Message";
+  if (sendBtn) {
+    sendBtn.disabled = true;
+    sendBtn.textContent = "Sending...";
+  }
+
+  try {
+    const response = await fetch(FORMSUBMIT_ENDPOINT, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Accept: "application/json"
+      },
+      body: JSON.stringify({
+        name,
+        email,
+        subject,
+        message,
+        _subject: "Portfolio Contact: " + subject,
+        _replyto: email,
+        _template: "table",
+        _captcha: "false",
+        _honey: honey
+      })
+    });
+
+    let data = null;
+    try {
+      data = await response.json();
+    } catch (_) {
+      data = null;
+    }
+
+    const isSuccess = response.ok && data && (data.success === true || data.success === "true");
+
+    if (isSuccess) {
+      nam_txt.value = "";
+      email_txt.value = "";
+      subject_txt.value = "";
+      message_txt.value = "";
+      success("Message sent! Thank you.");
+    } else {
+      const serverMsg = data && typeof data.message === "string" && data.message.trim()
+        ? data.message.trim()
+        : "Failed to send message. Please try again.";
+      failure(serverMsg);
+    }
+  } catch (_) {
+    failure("Network error. Please try again or email directly.");
+  } finally {
+    if (sendBtn) {
+      sendBtn.disabled = false;
+      sendBtn.textContent = originalBtnText;
+    }
+  }
 }
 
-function success() {
-  let thank = document.querySelector(".msg-pop-up");
-  thank.style.display = "block";
-  setTimeout(() => {
-    thank.style.display = "none";
-  }, 1000);
+function showPopup(selector, fallbackText, customText, duration) {
+  const thank = document.querySelector(".msg-pop-up");
+  const fail = document.querySelector(".failed-msgpop");
+  if (thank) thank.style.display = "none";
+  if (fail) fail.style.display = "none";
+
+  const el = document.querySelector(selector);
+  if (!el) return;
+  el.textContent = customText || fallbackText;
+  el.style.display = "block";
+
+  if (popupTimer) {
+    clearTimeout(popupTimer);
+  }
+  popupTimer = setTimeout(() => {
+    el.style.display = "none";
+  }, duration);
 }
 
-function failure() {
-  let fail = document.querySelector(".failed-msgpop");
-  fail.style.display = "block";
-  setTimeout(() => {
-    fail.style.display = "none";
-  }, 1000);
+function success(msg) {
+  showPopup(".msg-pop-up", "Message sent! Thank you.", msg, 4000);
+}
+
+function failure(msg) {
+  showPopup(".failed-msgpop", "Failed to send message. Please try again.", msg, 4500);
 }

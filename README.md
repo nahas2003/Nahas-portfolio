@@ -11,7 +11,7 @@ Live site: [muhammednahas.vercel.app](https://muhammednahas.vercel.app/)
 - **Core**: HTML5, CSS3, Vanilla JavaScript
 - **Animations & UI**: [Typed.js](https://github.com/mattboldt/typed.js/) (`2.0.12`), CSS section transitions, custom light/dark theme switcher with 5 color skins
 - **Icons & Fonts**: Font Awesome (`5.15.4`), Google Fonts (`Poppins`, `Roboto`)
-- **Contact Form**: [EmailJS](https://www.emailjs.com/) (`@emailjs/browser@3`)
+- **Contact Form**: [FormSubmit](https://formsubmit.co/) AJAX submission (`js/mail.js`) with success and error toast notifications
 - **Hosting**: Vercel
 
 ---
@@ -38,7 +38,7 @@ Live site: [muhammednahas.vercel.app](https://muhammednahas.vercel.app/)
     - *APJAKTU NSS Report Generator* ([Live](https://ktu-nss-report-generator.onrender.com/) · [GitHub](https://github.com/nahas2003/ktu-nss-report-generator-public) — `HTML`, `CSS`, `JavaScript`, `Python`, `Flask`)
     - *TeeBazaar*
     - *Rudhiram – Blood Donation Platform*
-- **Contact Form (`#contact`)**: Direct social links and EmailJS contact form (`js/mail.js`) with toast pop-up feedback.
+- **Contact Form (`#contact`)**: Direct social links and FormSubmit contact form (`js/mail.js`) with client-side validation and success/error toast popups.
 - **SEO & AI Crawler Support**: Canonical URL, `robots` directives, Open Graph and Twitter/X card metadata, `WebSite` + `Person` JSON-LD structured data, `robots.txt`, `sitemap.xml`, and `llms.txt`.
 
 ---
@@ -63,7 +63,7 @@ Nahas-portfolio/
 ├── js/
 │   ├── script.js                       # Typed.js roles, navigation, and mobile drawer
 │   ├── style-switcher.js               # Skin selector and dark/light mode toggle
-│   └── mail.js                         # EmailJS contact form handler
+│   └── mail.js                         # FormSubmit AJAX contact handler and toast popups
 ├── projects/
 │   └── project.js                      # Project dataset and fallback card renderer
 ├── images/
