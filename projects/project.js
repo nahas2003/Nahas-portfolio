@@ -22,7 +22,7 @@ const Projects = [
   {
     name: "NS-Kollam Website",
     about: "Structured web application involving backend engineering, database management, modular architecture, and full-stack application development.",
-    img: "https://image.thum.io/get/width/900/crop/600/noanimate/https://www.nskollam.com/",
+    img: "images/ns-kollam-website-preview.webp",
     icon: "fas fa-server",
     category: "Full-Stack Web Application",
     gitrepo: "",
@@ -41,7 +41,7 @@ const Projects = [
   {
     name: "Avanza Infotech Website",
     about: "Completed website development project for Avanza Infotech.",
-    img: "https://image.thum.io/get/width/900/crop/600/noanimate/https://www.avanzainfotech.com/",
+    img: "images/avanza-infotech-website-preview.webp",
     icon: "fas fa-laptop-code",
     category: "Completed Website Project",
     gitrepo: "",
@@ -77,7 +77,7 @@ const Projects = [
   {
     name: "APJAKTU NSS Report Generator",
     about: "A tool to automate the generation of formatted NSS activity reports for APJAKTU units, reducing manual effort and formatting errors.",
-    img: "https://i.ibb.co/6pXZdZp/NSS-Report-Generator.png",
+    img: "images/apjaktu-nss-report-generator-preview.webp",
     icon: "fas fa-file-alt",
     category: "Automation Web App",
     gitrepo: "https://github.com/nahas2003/ktu-nss-report-generator-public",
@@ -135,13 +135,13 @@ if (projects__container && !projects__container.querySelector(".portfolio-item")
          </div>`;
 
     const mediaMarkup = pro.img
-      ? `<img src="${pro.img}" alt="${pro.name} preview" loading="lazy" decoding="async" style="object-fit: cover; object-position: top;" onerror="this.style.display='none'; if(this.nextElementSibling) this.nextElementSibling.style.display='flex';" />${fallbackHeader}`
+      ? `<img src="${pro.img}" alt="${pro.name} preview" loading="lazy" decoding="async" style="object-fit: cover; object-position: top;" />${fallbackHeader}`
       : fallbackHeader;
 
     const actionLinks = [
-      pro.project_link ? `<a href="${pro.project_link}" target="_blank" rel="noopener noreferrer" class="see-project">Live💻</a>` : "",
-      pro.gitrepo ? `<a href="${pro.gitrepo}" target="_blank" rel="noopener noreferrer" class="github-repo">GitHub</a>` : "",
-      pro.paper_link ? `<a href="${pro.paper_link}" target="_blank" rel="noopener noreferrer" class="blog-post">IEEE Paper</a>` : ""
+      pro.project_link ? `<a href="${pro.project_link}" target="_blank" rel="noopener noreferrer" class="see-project" aria-label="${pro.name} live website">Live💻</a>` : "",
+      pro.gitrepo ? `<a href="${pro.gitrepo}" target="_blank" rel="noopener noreferrer" class="github-repo" aria-label="${pro.name} GitHub repository">GitHub</a>` : "",
+      pro.paper_link ? `<a href="${pro.paper_link}" target="_blank" rel="noopener noreferrer" class="blog-post" aria-label="${pro.name} IEEE Xplore paper">IEEE Paper</a>` : ""
     ].filter(Boolean).join(" ");
 
     const techMarkup = pro.tech_stackicons && pro.tech_stackicons.length > 0

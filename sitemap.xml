@@ -27,9 +27,24 @@
       <image:caption>IEEE ICSADL 2026 Certificate of Presentation awarded to Muhammed Nahas N</image:caption>
     </image:image>
     <image:image>
+      <image:loc>https://muhammednahas.vercel.app/images/ns-kollam-website-preview.webp</image:loc>
+      <image:title>NS-Kollam Website Preview</image:title>
+      <image:caption>NS-Kollam full-stack web application built with React, Java 21, Spring Boot 3.5, and PostgreSQL 18</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://muhammednahas.vercel.app/images/avanza-infotech-website-preview.webp</image:loc>
+      <image:title>Avanza Infotech Website Preview</image:title>
+      <image:caption>Avanza Infotech website built with React, Java, Spring Boot, and PostgreSQL</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://muhammednahas.vercel.app/images/spittourpreview.webp</image:loc>
       <image:title>SplitTour - Explore Together, Pay Smarter Preview</image:title>
       <image:caption>SplitTour group travel expense manager web application built with React, Vite, and Tailwind CSS</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://muhammednahas.vercel.app/images/apjaktu-nss-report-generator-preview.webp</image:loc>
+      <image:title>APJAKTU NSS Report Generator Preview</image:title>
+      <image:caption>APJAKTU NSS Report Generator automation web tool built with Python and Flask</image:caption>
     </image:image>
   </url>
 </urlset>
