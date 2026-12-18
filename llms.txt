@@ -1,13 +1,24 @@
 # Muhammed Nahas N
 
-> Personal portfolio of Muhammed Nahas N — Computer Science and Engineering graduate, Software Engineer, Full-Stack & Backend Developer, and Technical SEO Practitioner based in Karunagappally, Kollam, Kerala, India.
+> Personal portfolio of Muhammed Nahas N (commonly known as Nahas / Muhammed Nahas) — Computer Science and Engineering graduate, Software Engineer, Full-Stack & Backend Developer, and Technical SEO Practitioner based in Karunagappally, Kollam, Kerala, India.
 
 - Website: [Portfolio](https://muhammednahas.vercel.app/)
+- Resume / CV: [Muhammed Nahas N Resume (PDF)](https://muhammednahas.vercel.app/Resume/Nahas_Resume.pdf)
 - Sitemap: [Sitemap](https://muhammednahas.vercel.app/sitemap.xml)
+
+## Quick Facts
+
+- **Name**: Muhammed Nahas N (full name); commonly known as Nahas (also written as Muhammed Nahas)
+- **Current Role**: Software Engineer at Avanza Infotech (Networkz Systems, Kollam) — November 2026 – Present
+- **Location**: Karunagappally, Kollam, Kerala, India
+- **Education**: B.Tech in Computer Science and Engineering (2022–2026, First Class — College of Engineering Perumon, APJ Abdul Kalam Technological University); B.A. in Tourism Studies (2023–2026 — IGNOU)
+- **Core Tech Stack**: Java, Spring Boot, React, Next.js, TypeScript, PostgreSQL, MySQL, Python, REST APIs
+- **SEO & Digital Marketing**: Technical SEO, On-page SEO, Google Search Console, GA4, GTM, SEMrush, Structured Data
+- **Notable Honors**: APJAKTU University NSS Best Volunteer Award (Male Category) 2024–25, GATE 2026 Qualified (CS & IT), YIP 8.0 District-Level Winner, IEEE ICSADL 2026 Presenter & Author, APJAKTU University Republic Day Parade Commander 2026
 
 ## About
 
-Muhammed Nahas N is a Computer Science and Engineering graduate (2026) and Software Engineer building modern web applications, backend systems, and API-driven software solutions. His experience spans frontend and backend development, relational database management, AI-assisted development workflows, and digital marketing with a focus on technical search engine optimization (SEO), website auditing, and analytics. Alongside engineering, he has held leadership roles across the National Service Scheme (NSS), National Cadet Corps (NCC), and technical student chapters.
+Muhammed Nahas N — commonly known as Nahas (Muhammed Nahas) — is a Computer Science and Engineering graduate (2026) and Software Engineer building modern web applications, backend systems, and API-driven software solutions. His experience spans frontend and backend development, relational database management, AI-assisted development workflows, and digital marketing with a focus on technical search engine optimization (SEO), website auditing, and analytics. Alongside engineering, he has held leadership roles across the National Service Scheme (NSS), National Cadet Corps (NCC), and technical student chapters.
 
 - [About Section](https://muhammednahas.vercel.app/#about): Overview, education, experience, achievements, and leadership history.
 
@@ -21,7 +32,7 @@ Muhammed Nahas N is a Computer Science and Engineering graduate (2026) and Softw
 ## Professional Experience
 
 - **Software Engineer — Avanza Infotech (Networkz Systems, Kollam Campus)** (November 2026 – Present, Kollam, Kerala, India): Develops and maintains web-based software applications, working on frontend and backend development, API integration, database-related tasks, debugging, and testing.
-- **Digital Marketer — Khadamath** (September 2026 – October 2026): Worked on SEO and digital marketing activities for a UAE-based marketplace and business management platform, including technical SEO, on-page SEO, keyword research, Google Search Console, metadata optimization, indexing, and website optimization.
+- **Digital Marketing Specialist — Khadamath** (September 2026 – October 2026): Worked on SEO and digital marketing activities for a UAE-based marketplace and business management platform, including technical SEO, on-page SEO, keyword research, Google Search Console, metadata optimization, indexing, and website optimization.
 - **Software Engineer Intern — Networkz Systems, Kollam Campus** (May 2026 – August 2026, Kollam, Kerala, India): Contributed to web application development, feature implementation, API integration, and database-related development.
 - **UI/UX Design Intern — Infosys Springboard** (February 2026 – April 2026): Worked on the *Real-Time Maritime Vessel Tracking and Port Analytics System with Safety Visualization Tools* project, handling Figma UI/UX design, wireframing, prototyping, dashboard design, data visualization, notification and alert interfaces, and reusable design components.
 
@@ -61,6 +72,7 @@ Focus areas include Search Engine Optimization, Technical SEO, On-page SEO, Keyw
 
 ## Achievements and Leadership
 
+- **University NSS Best Volunteer Award (Male Category) — APJAKTU** (10 December 2026, Award Year: 2024–25): Selected by the National Service Scheme (NSS) Cell, APJ Abdul Kalam Technological University (APJAKTU), representing NSS Unit 313 (Units 539 & 313), College of Engineering Perumon (Notification Ref: `No/KTU/NSS/036/004/2026-27`, [Official Notification PDF](https://muhammednahas.vercel.app/documents/muhammed-nahas-apjaktu-nss-best-volunteer-award-2024-25-notification.pdf), [Facebook Announcement](https://www.facebook.com/share/v/1Dqg8Py1xA/), [Instagram Poster](https://www.instagram.com/p/DhCKwvBSX3U/?dmpr=bHd4ZXQweWhlanVt)).
 - **GATE 2026 Qualified** (2026): Computer Science and Information Technology.
 - **Young Innovators Program (YIP) 8.0 — District-Level Winner** (2026): Team Lead.
 - **IEEE Conference Paper Presentation — ICSADL 2026** (18–20 February 2026): Certificate of Presentation at the 5th International Conference on Sentiment Analysis and Deep Learning (Mid-West University, Birendranagar, Nepal) for *"Smart Farm Protection Systems based on AI: A Survey of Wildlife and Bird Intrusion Detection and Deterrence Techniques"* ([IEEE Xplore Document 11451990](https://ieeexplore.ieee.org/document/11451990/)).

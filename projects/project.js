@@ -59,7 +59,7 @@ const Projects = [
   {
     name: "SplitTour - Explore Together, Pay Smarter",
     about: "SplitTour is a group travel expense manager and planner. It allows users to collaboratively plan trips, track shared expenses, and split bills with ease.",
-    img: "images/spittourpreview.png",
+    img: "images/spittourpreview.webp",
     icon: "fas fa-route",
     category: "Travel & Expense App",
     gitrepo: "https://github.com/nahas2003/split-tour-web",

@@ -1,9 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://muhammednahas.vercel.app/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://muhammednahas.vercel.app/images/muhammed-nahas-software-engineer.webp</image:loc>
+      <image:title>Muhammed Nahas N — Software Engineer and Full-Stack Developer</image:title>
+      <image:caption>Portrait of Muhammed Nahas N, Software Engineer and Full-Stack Developer</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://muhammednahas.vercel.app/images/muhammed-nahas-apjaktu-nss-best-volunteer-award-2024-25.webp</image:loc>
+      <image:title>Muhammed Nahas N — APJAKTU University NSS Best Volunteer Award 2024-25</image:title>
+      <image:caption>Congratulatory poster for Muhammed Nahas N on winning the APJAKTU University NSS Best Volunteer Award (Male Category) 2024-25</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://muhammednahas.vercel.app/images/muhammed-nahas-yip-8-district-level-winner.webp</image:loc>
+      <image:title>Muhammed Nahas N — YIP 8.0 District-Level Winner</image:title>
+      <image:caption>Young Innovators Program (YIP) 8.0 District-Level Winner poster for Team Lead Muhammed Nahas N</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://muhammednahas.vercel.app/images/muhammed-nahas-ieee-icsadl-2026-certificate-of-presentation.webp</image:loc>
+      <image:title>Muhammed Nahas N — IEEE ICSADL 2026 Certificate of Presentation</image:title>
+      <image:caption>IEEE ICSADL 2026 Certificate of Presentation awarded to Muhammed Nahas N</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://muhammednahas.vercel.app/images/spittourpreview.webp</image:loc>
+      <image:title>SplitTour - Explore Together, Pay Smarter Preview</image:title>
+      <image:caption>SplitTour group travel expense manager web application built with React, Vite, and Tailwind CSS</image:caption>
+    </image:image>
   </url>
 </urlset>

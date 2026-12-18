@@ -24,7 +24,7 @@ Live site: [muhammednahas.vercel.app](https://muhammednahas.vercel.app/)
 - **About, Education, Experience, Achievements & Leadership (`#about`)**:
   - Education timeline covering completed B.Tech in Computer Science and Engineering (First Class, CEP / KTU) and completed B.A. in Tourism Studies (IGNOU Distance Education / ODL), Higher Secondary, and SSLC.
   - Professional experience timeline (Software Engineer at Avanza Infotech / Networkz Systems, Kollam; Digital Marketing Specialist at Khadamath; Software Engineer Intern at Networkz Systems, Kollam; UI/UX Design Intern at Infosys Springboard).
-  - Achievements & Certifications (GATE 2026 Qualified, YIP 8.0 District-Level Winner poster, IEEE ICSADL 2026 Certificate of Presentation & IEEE Xplore paper link, University Republic Day Parade Commander 2026 – NSS, NCC 'C' Certificate, LinkedIn Learning Unity & Vuforia certification).
+  - Achievements & Certifications (APJAKTU University NSS Best Volunteer Award 2024–25 Male Category with congratulatory poster, official notification PDF, and announcement links, GATE 2026 Qualified, YIP 8.0 District-Level Winner poster, IEEE ICSADL 2026 Certificate of Presentation & IEEE Xplore paper link, University Republic Day Parade Commander 2026 – NSS, NCC 'C' Certificate, LinkedIn Learning Unity & Vuforia certification).
   - Leadership & Extracurricular Activities (NSS, CSI Student Branch – CEP, BIS Club CEP, VYOM Space Club CEP, Kollam District Throwball Association, NCC).
 - **Categorized Skills & Digital Marketing (`#services`)**:
   - Organized skill cards across Programming Languages, Frontend Development, Backend Development, Database Technologies, Development Tools, AI & Computer Vision, AR Development, Digital Marketing & SEO, Design & Productivity, and Soft Skills.
@@ -66,11 +66,16 @@ Nahas-portfolio/
 │   └── mail.js                         # FormSubmit AJAX contact handler and toast popups
 ├── projects/
 │   └── project.js                      # Project dataset and fallback card renderer
+├── documents/
+│   └── muhammed-nahas-apjaktu-nss-best-volunteer-award-2024-25-notification.pdf
 ├── images/
 │   ├── muhammed-nahas-software-engineer.webp
+│   ├── muhammed-nahas-og-portrait.jpg
+│   ├── muhammed-nahas-apjaktu-nss-best-volunteer-award-2024-25.webp
 │   ├── muhammed-nahas-yip-8-district-level-winner.webp
 │   ├── muhammed-nahas-ieee-icsadl-2026-certificate-of-presentation.webp
 │   ├── photo.jpg
+│   ├── spittourpreview.webp
 │   ├── spittourpreview.png
 │   ├── arcore.png
 │   ├── arkit.jpeg
