@@ -47,6 +47,12 @@ Live site: [muhammednahas.vercel.app](https://muhammednahas.vercel.app/)
 
 ```text
 Nahas-portfolio/
+├── .well-known/
+│   ├── ard.json                        # Agentic Resource Discovery (ARD) manifest
+│   └── agent-skills/
+│       └── portfolio-guide/
+│           └── SKILL.md                # Structured AI agent portfolio skill guide
+├── vercel.json                         # Security headers (CSP, COOP, XFO) & cache rules
 ├── index.html                          # Main portfolio page, metadata, JSON-LD, and sections
 ├── llms.txt                            # Structured Markdown guide for AI systems
 ├── robots.txt                          # Crawler directives and sitemap reference
