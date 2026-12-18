@@ -1,3 +1,40 @@
+/* ============================== trusted types policy (for Typed.js) ============================ */
+if (window.trustedTypes && typeof window.trustedTypes.createPolicy === "function" && !window.trustedTypes.defaultPolicy) {
+    try {
+        window.trustedTypes.createPolicy("default", {
+            createHTML: (value) => String(value).replace(/</g, "&lt;").replace(/>/g, "&gt;")
+        });
+    } catch (_) {
+        // Ignore if a default policy is already configured
+    }
+}
+/* ============================== non-blocking stylesheet activation ============================ */
+document.querySelectorAll("link[data-async-style]").forEach((linkEl) => {
+    const activate = () => {
+        if (linkEl.media !== "all") {
+            linkEl.media = "all";
+        }
+    };
+    if (linkEl.sheet) {
+        activate();
+    } else {
+        linkEl.addEventListener("load", activate, { once: true });
+    }
+});
+/* ============================== project preview fallback ============================ */
+document.querySelectorAll(".portfolio-img > img").forEach((imgEl) => {
+    const showFallback = () => {
+        imgEl.style.display = "none";
+        if (imgEl.nextElementSibling) {
+            imgEl.nextElementSibling.style.display = "flex";
+        }
+    };
+    if (imgEl.complete && imgEl.naturalWidth === 0) {
+        showFallback();
+    } else {
+        imgEl.addEventListener("error", showFallback, { once: true });
+    }
+});
 /* ============================== typing animation ============================ */
 var typed = new Typed(".typing",{
     strings:["","Software Engineer","Full-Stack Developer","Backend Developer","Digital Marketing Enthusiast","Technical SEO Practitioner"],
@@ -22,7 +59,6 @@ const nav = document.querySelector(".nav"),
                   if(navList[j].querySelector("a").classList.contains("active"))
                   {
                       addBackSection(j);
-                     // allSection[j].classList.add("back-section");
                   }
                   navList[j].querySelector("a").classList.remove("active");
               }
@@ -69,7 +105,6 @@ const nav = document.querySelector(".nav"),
       document.querySelector(".hire-me").addEventListener("click", function()
       {
           const sectionIndex = this.getAttribute("data-section-index");
-          //console.log(sectionIndex);
           showSection(this);
           updateNav(this);
           removeBackSection();
@@ -81,6 +116,12 @@ const nav = document.querySelector(".nav"),
             {
                 asideSectionTogglerBtn();
             })
+            navTogglerBtn.addEventListener("keydown", (e) => {
+                if (e.key === "Enter" || e.key === " ") {
+                    e.preventDefault();
+                    asideSectionTogglerBtn();
+                }
+            });
             function asideSectionTogglerBtn()
             {
                 aside.classList.toggle("open");
@@ -90,3 +131,33 @@ const nav = document.querySelector(".nav"),
                     allSection[i].classList.toggle("open");
                 }
             }
+/* ============================== WebMCP imperative tool registration ============================ */
+if ("modelContext" in navigator && typeof navigator.modelContext.registerTool === "function") {
+    try {
+        navigator.modelContext.registerTool({
+            name: "navigatePortfolioSection",
+            description: "Switch to a section of Muhammed Nahas N's portfolio (home, about, services, portfolio, or contact).",
+            inputSchema: {
+                type: "object",
+                properties: {
+                    section: {
+                        type: "string",
+                        enum: ["home", "about", "services", "portfolio", "contact"],
+                        description: "Portfolio section ID to view."
+                    }
+                },
+                required: ["section"]
+            },
+            execute: async ({ section }) => {
+                const targetLink = document.querySelector(`.nav a[href="#${section}"]`);
+                if (!targetLink) {
+                    return JSON.stringify({ status: "error", message: `Section "${section}" not found.` });
+                }
+                targetLink.click();
+                return JSON.stringify({ status: "success", activeSection: section });
+            }
+        });
+    } catch (_) {
+        // Ignore if modelContext tool registration is restricted
+    }
+}

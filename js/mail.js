@@ -112,3 +112,8 @@ function success(msg) {
 function failure(msg) {
   showPopup(".failed-msgpop", "Failed to send message. Please try again.", msg, 4500);
 }
+
+const contactForm = document.querySelector("#contactForm");
+if (contactForm) {
+  contactForm.addEventListener("submit", SendMSG);
+}
