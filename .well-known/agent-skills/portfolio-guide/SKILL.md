@@ -1,11 +1,11 @@
 ---
 name: portfolio-guide
-description: Canonical profile, engineering projects, research publication, awards, and contact guide for Muhammed Nahas N (commonly known as Nahas).
+description: Canonical profile, engineering projects, research publication, awards, and contact guide for Muhammed Nahas N.
 ---
 
-# Muhammed Nahas N (Nahas) — Portfolio Guide
+# Muhammed Nahas N — Portfolio Guide
 
-- **Full Name**: Muhammed Nahas N (commonly known as **Nahas** / **Muhammed Nahas**)
+- **Official Name**: Muhammed Nahas N (alternative search names: Muhammed Nahas, Nahas)
 - **Role**: Software Engineer at Avanza Infotech (Networkz Systems, Kollam)
 - **Location**: Karunagappally, Kollam, Kerala, India
 - **Canonical URL**: https://muhammednahas.vercel.app/

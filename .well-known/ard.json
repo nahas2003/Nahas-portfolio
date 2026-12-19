@@ -1,16 +1,16 @@
 {
   "specVersion": "1.0",
   "host": {
-    "displayName": "Muhammed Nahas N (Nahas) Portfolio",
+    "displayName": "Muhammed Nahas N Portfolio",
     "identifier": "https://muhammednahas.vercel.app/"
   },
   "entries": [
     {
       "identifier": "urn:air:muhammednahas.vercel.app:portfolio-guide:skill",
-      "displayName": "Muhammed Nahas N (Nahas) — Portfolio Guide & Inquiry",
+      "displayName": "Muhammed Nahas N — Portfolio Guide & Inquiry",
       "type": "application/agent-skills+md",
       "url": "https://muhammednahas.vercel.app/.well-known/agent-skills/portfolio-guide/SKILL.md",
-      "description": "Structured guide for discovering the background, projects, IEEE publication, awards, and contact details of Muhammed Nahas N (commonly known as Nahas).",
+      "description": "Structured guide for discovering the background, projects, IEEE publication, awards, and contact details of Muhammed Nahas N.",
       "capabilities": [
         "ProfileLookup",
         "ProjectDiscovery",
@@ -26,7 +26,7 @@
         "technical-seo"
       ],
       "representativeQueries": [
-        "Who is Muhammed Nahas N (Nahas) and what is his tech stack?",
+        "Who is Muhammed Nahas N and what is his tech stack?",
         "List Muhammed Nahas N's software projects, IEEE publication, and NSS awards",
         "How can I contact Muhammed Nahas N for software engineering or SEO opportunities?"
       ],

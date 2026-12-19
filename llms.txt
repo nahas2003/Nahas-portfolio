@@ -1,6 +1,6 @@
 # Muhammed Nahas N
 
-> Personal portfolio of Muhammed Nahas N (commonly known as Nahas / Muhammed Nahas) — Computer Science and Engineering graduate, Software Engineer, Full-Stack & Backend Developer, and Technical SEO Practitioner based in Karunagappally, Kollam, Kerala, India.
+> Personal portfolio of Muhammed Nahas N — Computer Science and Engineering graduate, Software Engineer, Full-Stack & Backend Developer, and Technical SEO Practitioner based in Karunagappally, Kollam, Kerala, India.
 
 - Website: [Portfolio](https://muhammednahas.vercel.app/)
 - Resume / CV: [Muhammed Nahas N Resume (PDF)](https://muhammednahas.vercel.app/Resume/Nahas_Resume.pdf)
@@ -8,7 +8,7 @@
 
 ## Quick Facts
 
-- **Name**: Muhammed Nahas N (full name); commonly known as Nahas (also written as Muhammed Nahas)
+- **Name**: Muhammed Nahas N (also referenced in search as Muhammed Nahas, Nahas)
 - **Current Role**: Software Engineer at Avanza Infotech (Networkz Systems, Kollam) — November 2026 – Present
 - **Location**: Karunagappally, Kollam, Kerala, India
 - **Education**: B.Tech in Computer Science and Engineering (2022–2026, First Class — College of Engineering Perumon, APJ Abdul Kalam Technological University); B.A. in Tourism Studies (2023–2026 — IGNOU)
@@ -18,7 +18,7 @@
 
 ## About
 
-Muhammed Nahas N — commonly known as Nahas (Muhammed Nahas) — is a Computer Science and Engineering graduate (2026) and Software Engineer building modern web applications, backend systems, and API-driven software solutions. His experience spans frontend and backend development, relational database management, AI-assisted development workflows, and digital marketing with a focus on technical search engine optimization (SEO), website auditing, and analytics. Alongside engineering, he has held leadership roles across the National Service Scheme (NSS), National Cadet Corps (NCC), and technical student chapters.
+Muhammed Nahas N is a Computer Science and Engineering graduate (2026) and Software Engineer building modern web applications, backend systems, and API-driven software solutions. His experience spans frontend and backend development, relational database management, AI-assisted development workflows, and digital marketing with a focus on technical search engine optimization (SEO), website auditing, and analytics. Alongside engineering, he has held leadership roles across the National Service Scheme (NSS), National Cadet Corps (NCC), and technical student chapters.
 
 - [About Section](https://muhammednahas.vercel.app/#about): Overview, education, experience, achievements, and leadership history.
 
